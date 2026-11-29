@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "status": "completed",
-  "generatedAt": "2026-11-22T14:22:10.529085+00:00",
-  "asOf": "2026-11-22",
+  "generatedAt": "2026-11-29T21:26:16.092839+00:00",
+  "asOf": "2026-11-29",
   "study": "V3 corrected weekly multi-factor evaluation",
   "universe": {
     "stocks": [
@@ -38,21 +38,21 @@
     ]
   },
   "coverage": {
-    "requiredFiles": 588,
-    "fetchedFiles": 588,
+    "requiredFiles": 592,
+    "fetchedFiles": 592,
     "failures": 0,
-    "weeks": 141,
-    "eventRows": 843
+    "weeks": 142,
+    "eventRows": 849
   },
   "strategyMetrics": [
     {
       "period": "all",
       "strategy": "hold0050",
-      "weeks": 141,
-      "cumulative_pct": 194.77,
-      "annualized_pct": 48.98,
-      "max_open_to_open_drawdown_pct": -20.42,
-      "sharpe_0pct_cash": 1.68,
+      "weeks": 142,
+      "cumulative_pct": 145.83,
+      "annualized_pct": 39.01,
+      "max_open_to_open_drawdown_pct": -27.08,
+      "sharpe_0pct_cash": 1.33,
       "avg_stock_exposure_pct": 100.0,
       "rebalanced_weeks": 1,
       "gross_turnover": 1.0
@@ -60,98 +60,98 @@
     {
       "period": "all",
       "strategy": "composite",
-      "weeks": 141,
-      "cumulative_pct": 357.42,
-      "annualized_pct": 75.2,
-      "max_open_to_open_drawdown_pct": -61.25,
-      "sharpe_0pct_cash": 1.17,
+      "weeks": 142,
+      "cumulative_pct": 290.36,
+      "annualized_pct": 64.66,
+      "max_open_to_open_drawdown_pct": -65.65,
+      "sharpe_0pct_cash": 1.07,
       "avg_stock_exposure_pct": 100.0,
-      "rebalanced_weeks": 141,
-      "gross_turnover": 147.59
+      "rebalanced_weeks": 142,
+      "gross_turnover": 148.59
     },
     {
       "period": "all",
       "strategy": "equal",
-      "weeks": 141,
-      "cumulative_pct": 408.3,
-      "annualized_pct": 82.14,
-      "max_open_to_open_drawdown_pct": -36.39,
-      "sharpe_0pct_cash": 1.65,
+      "weeks": 142,
+      "cumulative_pct": 272.06,
+      "annualized_pct": 61.79,
+      "max_open_to_open_drawdown_pct": -51.3,
+      "sharpe_0pct_cash": 1.3,
       "avg_stock_exposure_pct": 100.0,
-      "rebalanced_weeks": 141,
-      "gross_turnover": 6.78
+      "rebalanced_weeks": 142,
+      "gross_turnover": 6.79
     },
     {
       "period": "all",
       "strategy": "foreign",
-      "weeks": 141,
-      "cumulative_pct": 147.7,
-      "annualized_pct": 39.73,
-      "max_open_to_open_drawdown_pct": -58.69,
-      "sharpe_0pct_cash": 0.87,
+      "weeks": 142,
+      "cumulative_pct": 79.13,
+      "annualized_pct": 23.8,
+      "max_open_to_open_drawdown_pct": -69.3,
+      "sharpe_0pct_cash": 0.65,
       "avg_stock_exposure_pct": 100.0,
-      "rebalanced_weeks": 141,
-      "gross_turnover": 175.49
+      "rebalanced_weeks": 142,
+      "gross_turnover": 176.49
     },
     {
       "period": "all",
       "strategy": "foreignPositive",
-      "weeks": 141,
-      "cumulative_pct": 384.77,
-      "annualized_pct": 78.99,
-      "max_open_to_open_drawdown_pct": -35.36,
-      "sharpe_0pct_cash": 1.3,
+      "weeks": 142,
+      "cumulative_pct": 251.42,
+      "annualized_pct": 58.45,
+      "max_open_to_open_drawdown_pct": -50.33,
+      "sharpe_0pct_cash": 1.06,
       "avg_stock_exposure_pct": 91.5,
-      "rebalanced_weeks": 140,
-      "gross_turnover": 153.09
+      "rebalanced_weeks": 141,
+      "gross_turnover": 154.42
     },
     {
       "period": "all",
       "strategy": "margin",
-      "weeks": 141,
-      "cumulative_pct": 137.92,
-      "annualized_pct": 37.67,
-      "max_open_to_open_drawdown_pct": -51.65,
-      "sharpe_0pct_cash": 0.82,
+      "weeks": 142,
+      "cumulative_pct": 72.07,
+      "annualized_pct": 21.99,
+      "max_open_to_open_drawdown_pct": -63.22,
+      "sharpe_0pct_cash": 0.62,
       "avg_stock_exposure_pct": 100.0,
-      "rebalanced_weeks": 141,
-      "gross_turnover": 187.59
+      "rebalanced_weeks": 142,
+      "gross_turnover": 188.59
     },
     {
       "period": "all",
       "strategy": "momentum",
-      "weeks": 141,
-      "cumulative_pct": 850.95,
-      "annualized_pct": 129.48,
-      "max_open_to_open_drawdown_pct": -47.69,
-      "sharpe_0pct_cash": 1.59,
+      "weeks": 142,
+      "cumulative_pct": 713.9,
+      "annualized_pct": 115.5,
+      "max_open_to_open_drawdown_pct": -52.78,
+      "sharpe_0pct_cash": 1.48,
       "avg_stock_exposure_pct": 100.0,
-      "rebalanced_weeks": 141,
+      "rebalanced_weeks": 142,
       "gross_turnover": 84.45
     },
     {
       "period": "all",
       "strategy": "trust",
-      "weeks": 141,
-      "cumulative_pct": 142.7,
-      "annualized_pct": 38.68,
-      "max_open_to_open_drawdown_pct": -58.76,
-      "sharpe_0pct_cash": 0.94,
+      "weeks": 142,
+      "cumulative_pct": 78.41,
+      "annualized_pct": 23.61,
+      "max_open_to_open_drawdown_pct": -67.74,
+      "sharpe_0pct_cash": 0.68,
       "avg_stock_exposure_pct": 100.0,
-      "rebalanced_weeks": 141,
+      "rebalanced_weeks": 142,
       "gross_turnover": 160.18
     },
     {
       "period": "all",
       "strategy": "trustPositive",
-      "weeks": 141,
-      "cumulative_pct": 299.97,
-      "annualized_pct": 66.73,
-      "max_open_to_open_drawdown_pct": -48.02,
-      "sharpe_0pct_cash": 1.36,
+      "weeks": 142,
+      "cumulative_pct": 194.04,
+      "annualized_pct": 48.43,
+      "max_open_to_open_drawdown_pct": -59.81,
+      "sharpe_0pct_cash": 1.07,
       "avg_stock_exposure_pct": 97.9,
-      "rebalanced_weeks": 140,
-      "gross_turnover": 132.34
+      "rebalanced_weeks": 141,
+      "gross_turnover": 132.84
     },
     {
       "period": "development",
@@ -264,11 +264,11 @@
     {
       "period": "evaluation",
       "strategy": "hold0050",
-      "weeks": 44,
-      "cumulative_pct": 48.39,
-      "annualized_pct": 59.43,
-      "max_open_to_open_drawdown_pct": -17.37,
-      "sharpe_0pct_cash": 1.66,
+      "weeks": 45,
+      "cumulative_pct": 23.76,
+      "annualized_pct": 27.93,
+      "max_open_to_open_drawdown_pct": -27.08,
+      "sharpe_0pct_cash": 0.87,
       "avg_stock_exposure_pct": 100.0,
       "rebalanced_weeks": 1,
       "gross_turnover": 1.0
@@ -276,132 +276,132 @@
     {
       "period": "evaluation",
       "strategy": "composite",
-      "weeks": 44,
-      "cumulative_pct": 154.7,
-      "annualized_pct": 201.89,
-      "max_open_to_open_drawdown_pct": -61.25,
-      "sharpe_0pct_cash": 1.54,
+      "weeks": 45,
+      "cumulative_pct": 117.36,
+      "annualized_pct": 145.26,
+      "max_open_to_open_drawdown_pct": -65.65,
+      "sharpe_0pct_cash": 1.34,
       "avg_stock_exposure_pct": 100.0,
-      "rebalanced_weeks": 44,
-      "gross_turnover": 44.86
+      "rebalanced_weeks": 45,
+      "gross_turnover": 45.86
     },
     {
       "period": "evaluation",
       "strategy": "equal",
-      "weeks": 44,
-      "cumulative_pct": 103.19,
-      "annualized_pct": 131.14,
-      "max_open_to_open_drawdown_pct": -36.39,
-      "sharpe_0pct_cash": 1.62,
+      "weeks": 45,
+      "cumulative_pct": 48.73,
+      "annualized_pct": 58.2,
+      "max_open_to_open_drawdown_pct": -51.3,
+      "sharpe_0pct_cash": 1.0,
       "avg_stock_exposure_pct": 100.0,
-      "rebalanced_weeks": 44,
-      "gross_turnover": 3.44
+      "rebalanced_weeks": 45,
+      "gross_turnover": 3.45
     },
     {
       "period": "evaluation",
       "strategy": "foreign",
-      "weeks": 44,
-      "cumulative_pct": 45.6,
-      "annualized_pct": 55.89,
-      "max_open_to_open_drawdown_pct": -58.69,
-      "sharpe_0pct_cash": 0.92,
+      "weeks": 45,
+      "cumulative_pct": 5.29,
+      "annualized_pct": 6.14,
+      "max_open_to_open_drawdown_pct": -69.3,
+      "sharpe_0pct_cash": 0.51,
       "avg_stock_exposure_pct": 100.0,
-      "rebalanced_weeks": 44,
-      "gross_turnover": 55.89
+      "rebalanced_weeks": 45,
+      "gross_turnover": 56.89
     },
     {
       "period": "evaluation",
       "strategy": "foreignPositive",
-      "weeks": 44,
-      "cumulative_pct": 163.31,
-      "annualized_pct": 213.99,
-      "max_open_to_open_drawdown_pct": -33.91,
-      "sharpe_0pct_cash": 1.69,
-      "avg_stock_exposure_pct": 90.9,
-      "rebalanced_weeks": 43,
-      "gross_turnover": 50.34
+      "weeks": 45,
+      "cumulative_pct": 90.88,
+      "annualized_pct": 111.07,
+      "max_open_to_open_drawdown_pct": -50.33,
+      "sharpe_0pct_cash": 1.23,
+      "avg_stock_exposure_pct": 91.1,
+      "rebalanced_weeks": 44,
+      "gross_turnover": 51.68
     },
     {
       "period": "evaluation",
       "strategy": "margin",
-      "weeks": 44,
-      "cumulative_pct": 154.76,
-      "annualized_pct": 201.98,
-      "max_open_to_open_drawdown_pct": -50.5,
-      "sharpe_0pct_cash": 1.61,
+      "weeks": 45,
+      "cumulative_pct": 84.24,
+      "annualized_pct": 102.62,
+      "max_open_to_open_drawdown_pct": -63.22,
+      "sharpe_0pct_cash": 1.18,
       "avg_stock_exposure_pct": 100.0,
-      "rebalanced_weeks": 44,
-      "gross_turnover": 57.96
+      "rebalanced_weeks": 45,
+      "gross_turnover": 58.96
     },
     {
       "period": "evaluation",
       "strategy": "momentum",
-      "weeks": 44,
-      "cumulative_pct": 277.69,
-      "annualized_pct": 380.92,
-      "max_open_to_open_drawdown_pct": -47.69,
-      "sharpe_0pct_cash": 2.01,
+      "weeks": 45,
+      "cumulative_pct": 223.26,
+      "annualized_pct": 287.99,
+      "max_open_to_open_drawdown_pct": -52.78,
+      "sharpe_0pct_cash": 1.79,
       "avg_stock_exposure_pct": 100.0,
-      "rebalanced_weeks": 44,
-      "gross_turnover": 23.33
+      "rebalanced_weeks": 45,
+      "gross_turnover": 23.34
     },
     {
       "period": "evaluation",
       "strategy": "trust",
-      "weeks": 44,
-      "cumulative_pct": 13.96,
-      "annualized_pct": 16.71,
-      "max_open_to_open_drawdown_pct": -58.76,
-      "sharpe_0pct_cash": 0.57,
+      "weeks": 45,
+      "cumulative_pct": -16.23,
+      "annualized_pct": -18.5,
+      "max_open_to_open_drawdown_pct": -67.74,
+      "sharpe_0pct_cash": 0.1,
       "avg_stock_exposure_pct": 100.0,
-      "rebalanced_weeks": 44,
+      "rebalanced_weeks": 45,
       "gross_turnover": 49.5
     },
     {
       "period": "evaluation",
       "strategy": "trustPositive",
-      "weeks": 44,
-      "cumulative_pct": 70.81,
-      "annualized_pct": 88.28,
-      "max_open_to_open_drawdown_pct": -48.02,
-      "sharpe_0pct_cash": 1.29,
+      "weeks": 45,
+      "cumulative_pct": 25.57,
+      "annualized_pct": 30.1,
+      "max_open_to_open_drawdown_pct": -59.81,
+      "sharpe_0pct_cash": 0.73,
       "avg_stock_exposure_pct": 100.0,
-      "rebalanced_weeks": 44,
-      "gross_turnover": 39.07
+      "rebalanced_weeks": 45,
+      "gross_turnover": 39.57
     }
   ],
   "informationCoefficients": [
     {
       "period": "all",
       "feature": "foreign",
-      "weeks": 141,
-      "mean_weekly_IC": -0.0002,
-      "IC_positive_fraction": 0.4965,
-      "IC_t_stat_descriptive": -0.005
+      "weeks": 142,
+      "mean_weekly_IC": -0.0004,
+      "IC_positive_fraction": 0.493,
+      "IC_t_stat_descriptive": -0.01
     },
     {
       "period": "all",
       "feature": "trust",
-      "weeks": 141,
-      "mean_weekly_IC": -0.0015,
-      "IC_positive_fraction": 0.4894,
-      "IC_t_stat_descriptive": -0.038
+      "weeks": 142,
+      "mean_weekly_IC": -0.0025,
+      "IC_positive_fraction": 0.4859,
+      "IC_t_stat_descriptive": -0.063
     },
     {
       "period": "all",
       "feature": "margin",
-      "weeks": 141,
-      "mean_weekly_IC": 0.0176,
-      "IC_positive_fraction": 0.5106,
-      "IC_t_stat_descriptive": 0.475
+      "weeks": 142,
+      "mean_weekly_IC": 0.0169,
+      "IC_positive_fraction": 0.507,
+      "IC_t_stat_descriptive": 0.459
     },
     {
       "period": "all",
       "feature": "momentum",
-      "weeks": 141,
-      "mean_weekly_IC": 0.0681,
-      "IC_positive_fraction": 0.5461,
-      "IC_t_stat_descriptive": 1.72
+      "weeks": 142,
+      "mean_weekly_IC": 0.0734,
+      "IC_positive_fraction": 0.5493,
+      "IC_t_stat_descriptive": 1.851
     },
     {
       "period": "development",
@@ -438,34 +438,34 @@
     {
       "period": "evaluation",
       "feature": "foreign",
-      "weeks": 44,
-      "mean_weekly_IC": -0.0247,
-      "IC_positive_fraction": 0.4773,
-      "IC_t_stat_descriptive": -0.335
+      "weeks": 45,
+      "mean_weekly_IC": -0.0248,
+      "IC_positive_fraction": 0.4667,
+      "IC_t_stat_descriptive": -0.344
     },
     {
       "period": "evaluation",
       "feature": "trust",
-      "weeks": 44,
-      "mean_weekly_IC": 0.0169,
-      "IC_positive_fraction": 0.5,
-      "IC_t_stat_descriptive": 0.211
+      "weeks": 45,
+      "mean_weekly_IC": 0.0133,
+      "IC_positive_fraction": 0.4889,
+      "IC_t_stat_descriptive": 0.17
     },
     {
       "period": "evaluation",
       "feature": "margin",
-      "weeks": 44,
-      "mean_weekly_IC": -0.0169,
-      "IC_positive_fraction": 0.5227,
-      "IC_t_stat_descriptive": -0.303
+      "weeks": 45,
+      "mean_weekly_IC": -0.0184,
+      "IC_positive_fraction": 0.5111,
+      "IC_t_stat_descriptive": -0.338
     },
     {
       "period": "evaluation",
       "feature": "momentum",
-      "weeks": 44,
-      "mean_weekly_IC": 0.1065,
-      "IC_positive_fraction": 0.5455,
-      "IC_t_stat_descriptive": 1.464
+      "weeks": 45,
+      "mean_weekly_IC": 0.1225,
+      "IC_positive_fraction": 0.5556,
+      "IC_t_stat_descriptive": 1.682
     }
   ],
   "exclusions": [
