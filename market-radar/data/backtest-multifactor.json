@@ -2,13 +2,15 @@
   "schema": 2,
   "status": "exploratory_partial_pit",
   "study": "MARKET RADAR historical 45/35/20 factor ablation",
-  "asOf": "2026-11-16",
-  "producedAt": "2026-11-23T14:31:03.875Z",
+  "asOf": "2026-11-30",
+  "producedAt": "2026-12-01T03:52:16.344Z",
   "period": {
     "firstSignal": "2026-09-04",
-    "lastExit": "2026-11-16",
-    "weeks": 10,
+    "lastExit": "2026-11-30",
+    "weeks": 12,
     "qualifyingPerWeek": [
+      177,
+      177,
       177,
       177,
       177,
@@ -54,46 +56,47 @@
   ],
   "marketRegimes": {
     "marketUp": {
-      "weeks": 2,
+      "weeks": 3,
       "signalDates": [
         "2026-09-11",
-        "2026-09-24"
+        "2026-09-24",
+        "2026-11-20"
       ],
       "strategies": {
         "fullDiv": {
-          "weeks": 2,
-          "meanWeeklyNetPct": 2.942,
-          "meanWeeklyExcessVs0050Ppt": -1.228,
-          "beat0050Weeks": 0
+          "weeks": 3,
+          "meanWeeklyNetPct": 4.407,
+          "meanWeeklyExcessVs0050Ppt": -2.167,
+          "beat0050Weeks": 1
         },
         "full": {
-          "weeks": 2,
-          "meanWeeklyNetPct": 3.029,
-          "meanWeeklyExcessVs0050Ppt": -1.142,
-          "beat0050Weeks": 0
+          "weeks": 3,
+          "meanWeeklyNetPct": 4.303,
+          "meanWeeklyExcessVs0050Ppt": -2.271,
+          "beat0050Weeks": 1
         },
         "chip": {
-          "weeks": 2,
-          "meanWeeklyNetPct": 1.26,
-          "meanWeeklyExcessVs0050Ppt": -2.911,
+          "weeks": 3,
+          "meanWeeklyNetPct": 3.413,
+          "meanWeeklyExcessVs0050Ppt": -3.16,
           "beat0050Weeks": 0
         },
         "fundamental": {
-          "weeks": 2,
-          "meanWeeklyNetPct": 4.843,
-          "meanWeeklyExcessVs0050Ppt": 0.673,
-          "beat0050Weeks": 1
+          "weeks": 3,
+          "meanWeeklyNetPct": 8.2,
+          "meanWeeklyExcessVs0050Ppt": 1.627,
+          "beat0050Weeks": 2
         },
         "relative": {
-          "weeks": 2,
-          "meanWeeklyNetPct": 4.2,
-          "meanWeeklyExcessVs0050Ppt": 0.03,
+          "weeks": 3,
+          "meanWeeklyNetPct": 4.124,
+          "meanWeeklyExcessVs0050Ppt": -2.449,
           "beat0050Weeks": 1
         }
       }
     },
     "marketDown": {
-      "weeks": 8,
+      "weeks": 9,
       "signalDates": [
         "2026-09-04",
         "2026-09-18",
@@ -102,37 +105,38 @@
         "2026-10-16",
         "2026-10-22",
         "2026-10-30",
-        "2026-11-06"
+        "2026-11-06",
+        "2026-11-13"
       ],
       "strategies": {
         "fullDiv": {
-          "weeks": 8,
-          "meanWeeklyNetPct": -1.708,
-          "meanWeeklyExcessVs0050Ppt": 0.886,
-          "beat0050Weeks": 5
+          "weeks": 9,
+          "meanWeeklyNetPct": -2.86,
+          "meanWeeklyExcessVs0050Ppt": 0.534,
+          "beat0050Weeks": 4
         },
         "full": {
-          "weeks": 8,
-          "meanWeeklyNetPct": -2.501,
-          "meanWeeklyExcessVs0050Ppt": 0.093,
-          "beat0050Weeks": 3
+          "weeks": 9,
+          "meanWeeklyNetPct": -2.148,
+          "meanWeeklyExcessVs0050Ppt": 1.247,
+          "beat0050Weeks": 7
         },
         "chip": {
-          "weeks": 8,
-          "meanWeeklyNetPct": -1.909,
-          "meanWeeklyExcessVs0050Ppt": 0.685,
-          "beat0050Weeks": 5
+          "weeks": 9,
+          "meanWeeklyNetPct": -2.39,
+          "meanWeeklyExcessVs0050Ppt": 1.005,
+          "beat0050Weeks": 6
         },
         "fundamental": {
-          "weeks": 8,
-          "meanWeeklyNetPct": -5.031,
-          "meanWeeklyExcessVs0050Ppt": -2.437,
+          "weeks": 9,
+          "meanWeeklyNetPct": -6.107,
+          "meanWeeklyExcessVs0050Ppt": -2.713,
           "beat0050Weeks": 1
         },
         "relative": {
-          "weeks": 8,
-          "meanWeeklyNetPct": -2.771,
-          "meanWeeklyExcessVs0050Ppt": -0.177,
+          "weeks": 9,
+          "meanWeeklyNetPct": -4.03,
+          "meanWeeklyExcessVs0050Ppt": -0.636,
           "beat0050Weeks": 4
         }
       }
@@ -140,76 +144,76 @@
   },
   "metrics": {
     "chip": {
-      "cumulativePct": -12.443,
-      "maxWeeklyDrawdownPct": -14.057,
-      "positiveWeeks": 3,
-      "beat0050Weeks": 5,
-      "estimatedTotalTradingCostPpt": 2.833,
-      "grossTurnover": 10.2,
-      "annualizedWeeklySharpe0Cash": -2.97
+      "cumulativePct": -11.586,
+      "maxWeeklyDrawdownPct": -17.466,
+      "positiveWeeks": 4,
+      "beat0050Weeks": 6,
+      "estimatedTotalTradingCostPpt": 3.653,
+      "grossTurnover": 13,
+      "annualizedWeeklySharpe0Cash": -1.61
     },
     "fundamental": {
-      "cumulativePct": -27.581,
-      "maxWeeklyDrawdownPct": -27.581,
-      "positiveWeeks": 2,
-      "beat0050Weeks": 2,
-      "estimatedTotalTradingCostPpt": 0.669,
-      "grossTurnover": 2.8,
-      "annualizedWeeklySharpe0Cash": -4.32
+      "cumulativePct": -29.03,
+      "maxWeeklyDrawdownPct": -38.24,
+      "positiveWeeks": 3,
+      "beat0050Weeks": 3,
+      "estimatedTotalTradingCostPpt": 0.903,
+      "grossTurnover": 3.6,
+      "annualizedWeeklySharpe0Cash": -2.3
     },
     "relative": {
-      "cumulativePct": -13.699,
-      "maxWeeklyDrawdownPct": -14.354,
-      "positiveWeeks": 4,
+      "cumulativePct": -22.931,
+      "maxWeeklyDrawdownPct": -26.166,
+      "positiveWeeks": 5,
       "beat0050Weeks": 5,
-      "estimatedTotalTradingCostPpt": 4.881,
-      "grossTurnover": 17.2,
-      "annualizedWeeklySharpe0Cash": -2.26
+      "estimatedTotalTradingCostPpt": 5.934,
+      "grossTurnover": 20.8,
+      "annualizedWeeklySharpe0Cash": -2.51
     },
     "full": {
-      "cumulativePct": -13.515,
-      "maxWeeklyDrawdownPct": -14.405,
-      "positiveWeeks": 2,
-      "beat0050Weeks": 3,
-      "estimatedTotalTradingCostPpt": 3.301,
-      "grossTurnover": 11.8,
-      "annualizedWeeklySharpe0Cash": -3.17
+      "cumulativePct": -7.159,
+      "maxWeeklyDrawdownPct": -15.55,
+      "positiveWeeks": 5,
+      "beat0050Weeks": 8,
+      "estimatedTotalTradingCostPpt": 3.77,
+      "grossTurnover": 13.4,
+      "annualizedWeeklySharpe0Cash": -0.92
     },
     "noChip": {
-      "cumulativePct": -22.037,
-      "maxWeeklyDrawdownPct": -22.037,
-      "positiveWeeks": 2,
+      "cumulativePct": -32.604,
+      "maxWeeklyDrawdownPct": -35.28,
+      "positiveWeeks": 3,
       "beat0050Weeks": 3,
-      "estimatedTotalTradingCostPpt": 4.53,
-      "grossTurnover": 16,
-      "annualizedWeeklySharpe0Cash": -4.22
+      "estimatedTotalTradingCostPpt": 5.7,
+      "grossTurnover": 20,
+      "annualizedWeeklySharpe0Cash": -3.66
     },
     "noFundamental": {
-      "cumulativePct": -12.506,
-      "maxWeeklyDrawdownPct": -12.506,
-      "positiveWeeks": 3,
-      "beat0050Weeks": 4,
-      "estimatedTotalTradingCostPpt": 4.296,
-      "grossTurnover": 15.2,
-      "annualizedWeeklySharpe0Cash": -3.51
+      "cumulativePct": -9.283,
+      "maxWeeklyDrawdownPct": -17.178,
+      "positiveWeeks": 5,
+      "beat0050Weeks": 8,
+      "estimatedTotalTradingCostPpt": 4.647,
+      "grossTurnover": 16.4,
+      "annualizedWeeklySharpe0Cash": -1.25
     },
     "noRelative": {
-      "cumulativePct": -9.322,
-      "maxWeeklyDrawdownPct": -14.399,
-      "positiveWeeks": 3,
-      "beat0050Weeks": 3,
-      "estimatedTotalTradingCostPpt": 2.131,
-      "grossTurnover": 7.8,
-      "annualizedWeeklySharpe0Cash": -1.9
+      "cumulativePct": -13.647,
+      "maxWeeklyDrawdownPct": -22.292,
+      "positiveWeeks": 5,
+      "beat0050Weeks": 6,
+      "estimatedTotalTradingCostPpt": 2.833,
+      "grossTurnover": 10.2,
+      "annualizedWeeklySharpe0Cash": -1.8
     },
     "fullDiv": {
-      "cumulativePct": -7.983,
-      "maxWeeklyDrawdownPct": -12.6,
-      "positiveWeeks": 4,
+      "cumulativePct": -13.194,
+      "maxWeeklyDrawdownPct": -21.302,
+      "positiveWeeks": 5,
       "beat0050Weeks": 5,
-      "estimatedTotalTradingCostPpt": 3.36,
-      "grossTurnover": 12,
-      "annualizedWeeklySharpe0Cash": -1.7
+      "estimatedTotalTradingCostPpt": 4.296,
+      "grossTurnover": 15.2,
+      "annualizedWeeklySharpe0Cash": -1.45
     }
   },
   "weekly": [
@@ -221,20 +225,20 @@
       "etf0050GrossPct": -2.73,
       "models": {
         "chip": {
-          "grossPct": -2.829,
+          "grossPct": -2.999,
           "costPct": 0.143,
-          "netPct": -2.972,
+          "netPct": -3.142,
           "codes": [
-            "2353",
+            "1402",
+            "3017",
             "2382",
             "2542",
-            "2603",
-            "2609",
-            "9910",
-            "1402",
-            "2301",
-            "2313",
-            "2618"
+            "1326",
+            "1605",
+            "1802",
+            "2353",
+            "2356",
+            "2455"
           ]
         },
         "fundamental": {
@@ -272,20 +276,20 @@
           ]
         },
         "full": {
-          "grossPct": -4.143,
+          "grossPct": -3.723,
           "costPct": 0.143,
-          "netPct": -4.285,
+          "netPct": -3.866,
           "codes": [
             "3017",
-            "2301",
             "2421",
-            "2382",
-            "2049",
-            "2353",
+            "2301",
             "3653",
+            "1802",
+            "2455",
+            "2382",
+            "2356",
             "2313",
-            "2609",
-            "1802"
+            "3231"
           ]
         },
         "noChip": {
@@ -306,54 +310,54 @@
           ]
         },
         "noFundamental": {
-          "grossPct": -3.971,
+          "grossPct": -4.172,
           "costPct": 0.143,
-          "netPct": -4.113,
+          "netPct": -4.315,
           "codes": [
+            "3017",
             "2353",
+            "3406",
             "2382",
             "2313",
-            "3017",
+            "2356",
+            "2421",
+            "3231",
             "4938",
-            "9910",
-            "2301",
-            "2357",
-            "3406",
-            "2609"
+            "3532"
           ]
         },
         "noRelative": {
-          "grossPct": 0.029,
+          "grossPct": -2.267,
           "costPct": 0.143,
-          "netPct": -0.113,
+          "netPct": -2.41,
           "codes": [
-            "2542",
-            "2603",
-            "2301",
             "3017",
-            "2609",
             "1802",
             "2455",
             "2615",
-            "3034",
-            "3443"
+            "2542",
+            "2603",
+            "1723",
+            "2301",
+            "2421",
+            "5534"
           ]
         },
         "fullDiv": {
-          "grossPct": -1.636,
+          "grossPct": -3.542,
           "costPct": 0.143,
-          "netPct": -1.779,
+          "netPct": -3.684,
           "codes": [
             "3017",
-            "2301",
             "2421",
-            "2049",
+            "2301",
             "3653",
-            "2609",
             "1802",
             "2455",
-            "3443",
-            "2542"
+            "3406",
+            "1402",
+            "2049",
+            "2408"
           ]
         }
       }
@@ -366,20 +370,20 @@
       "etf0050GrossPct": 4.163,
       "models": {
         "chip": {
-          "grossPct": 3.052,
-          "costPct": 0.292,
-          "netPct": 2.759,
+          "grossPct": 1.929,
+          "costPct": 0.409,
+          "netPct": 1.52,
           "codes": [
-            "2382",
-            "2603",
             "2618",
-            "2207",
-            "2542",
             "2610",
-            "3443",
             "3532",
-            "9910",
-            "1326"
+            "2382",
+            "1326",
+            "1605",
+            "2480",
+            "2603",
+            "2609",
+            "2892"
           ]
         },
         "fundamental": {
@@ -417,20 +421,20 @@
           ]
         },
         "full": {
-          "grossPct": 3.424,
-          "costPct": 0.468,
-          "netPct": 2.956,
+          "grossPct": 1.271,
+          "costPct": 0.526,
+          "netPct": 0.745,
           "codes": [
             "2603",
-            "2542",
-            "3034",
-            "2382",
             "2609",
             "2610",
             "2615",
             "2618",
-            "3044",
-            "3443"
+            "2542",
+            "2382",
+            "3034",
+            "4967",
+            "1402"
           ]
         },
         "noChip": {
@@ -451,54 +455,54 @@
           ]
         },
         "noFundamental": {
-          "grossPct": 1.047,
+          "grossPct": 1.237,
           "costPct": 0.468,
-          "netPct": 0.579,
+          "netPct": 0.769,
           "codes": [
-            "2382",
-            "2603",
             "2618",
             "3532",
-            "2207",
-            "2542",
             "2609",
             "2610",
+            "2892",
+            "2382",
+            "2603",
+            "2542",
             "2886",
-            "2892"
+            "1402"
           ]
         },
         "noRelative": {
-          "grossPct": 4.276,
-          "costPct": 0.117,
-          "netPct": 4.159,
+          "grossPct": 3.943,
+          "costPct": 0.351,
+          "netPct": 3.592,
           "codes": [
-            "2603",
-            "3443",
-            "2542",
             "3017",
-            "3034",
-            "2382",
+            "3443",
             "2455",
+            "2603",
             "2610",
             "2615",
-            "1802"
+            "2027",
+            "2049",
+            "2618",
+            "3653"
           ]
         },
         "fullDiv": {
-          "grossPct": 3.018,
+          "grossPct": 1.773,
           "costPct": 0.351,
-          "netPct": 2.667,
+          "netPct": 1.422,
           "codes": [
             "2603",
-            "2542",
-            "3034",
-            "2382",
             "2609",
-            "3044",
-            "3443",
+            "2542",
+            "2382",
+            "3034",
+            "4967",
             "1402",
-            "2207",
-            "3017"
+            "3017",
+            "2049",
+            "2421"
           ]
         }
       }
@@ -511,20 +515,20 @@
       "etf0050GrossPct": -0.045,
       "models": {
         "chip": {
-          "grossPct": -2.101,
-          "costPct": 0.351,
-          "netPct": -2.452,
+          "grossPct": -2.102,
+          "costPct": 0.292,
+          "netPct": -2.395,
           "codes": [
-            "2382",
             "2891",
-            "1802",
-            "2353",
             "2603",
-            "2610",
             "2618",
+            "2382",
             "2357",
             "2455",
-            "2480"
+            "2480",
+            "2886",
+            "2892",
+            "3017"
           ]
         },
         "fundamental": {
@@ -562,19 +566,19 @@
           ]
         },
         "full": {
-          "grossPct": -0.084,
-          "costPct": 0.468,
-          "netPct": -0.552,
+          "grossPct": 1.346,
+          "costPct": 0.526,
+          "netPct": 0.82,
           "codes": [
             "3017",
             "2455",
-            "2360",
             "3443",
-            "1802",
             "3034",
-            "2449",
-            "2454",
             "3653",
+            "2360",
+            "2421",
+            "3035",
+            "2449",
             "6770"
           ]
         },
@@ -596,54 +600,54 @@
           ]
         },
         "noFundamental": {
-          "grossPct": -2.159,
-          "costPct": 0.526,
-          "netPct": -2.685,
+          "grossPct": 2.068,
+          "costPct": 0.585,
+          "netPct": 1.483,
           "codes": [
             "3017",
             "2455",
-            "2360",
-            "3026",
             "3443",
-            "1802",
             "2421",
             "2480",
             "3034",
-            "2382"
+            "2891",
+            "3035",
+            "3653",
+            "2357"
           ]
         },
         "noRelative": {
-          "grossPct": -0.69,
+          "grossPct": 0.479,
           "costPct": 0.234,
-          "netPct": -0.924,
+          "netPct": 0.245,
           "codes": [
-            "1802",
-            "2382",
             "2455",
             "2603",
             "3017",
             "3034",
-            "2353",
-            "2360",
+            "2382",
             "3653",
-            "6770"
+            "2301",
+            "2618",
+            "3443",
+            "4736"
           ]
         },
         "fullDiv": {
-          "grossPct": 0.02,
-          "costPct": 0.351,
-          "netPct": -0.331,
+          "grossPct": -0.139,
+          "costPct": 0.409,
+          "netPct": -0.549,
           "codes": [
             "3017",
             "2455",
-            "2360",
             "3443",
-            "1802",
             "3034",
             "3653",
-            "3026",
-            "2382",
-            "5534"
+            "2360",
+            "2421",
+            "5534",
+            "2301",
+            "2480"
           ]
         }
       }
@@ -656,20 +660,20 @@
       "etf0050GrossPct": 4.178,
       "models": {
         "chip": {
-          "grossPct": 0.111,
-          "costPct": 0.351,
-          "netPct": -0.24,
+          "grossPct": 1.773,
+          "costPct": 0.175,
+          "netPct": 1.597,
           "codes": [
             "2891",
             "2892",
             "4736",
-            "1802",
-            "2382",
             "2618",
             "3017",
-            "9910",
-            "1513",
-            "2385"
+            "2455",
+            "3034",
+            "4961",
+            "2382",
+            "2480"
           ]
         },
         "fundamental": {
@@ -707,20 +711,20 @@
           ]
         },
         "full": {
-          "grossPct": 3.336,
-          "costPct": 0.234,
-          "netPct": 3.102,
+          "grossPct": 5.964,
+          "costPct": 0.292,
+          "netPct": 5.671,
           "codes": [
-            "1802",
             "3017",
-            "2454",
-            "3653",
             "2455",
             "4961",
-            "2449",
-            "9945",
-            "3026",
-            "3035"
+            "3653",
+            "2454",
+            "3035",
+            "4967",
+            "2027",
+            "3443",
+            "6213"
           ]
         },
         "noChip": {
@@ -741,54 +745,54 @@
           ]
         },
         "noFundamental": {
-          "grossPct": 3.206,
-          "costPct": 0.351,
-          "netPct": 2.855,
+          "grossPct": 4.694,
+          "costPct": 0.292,
+          "netPct": 4.402,
           "codes": [
-            "1802",
             "3017",
-            "2454",
             "4961",
-            "3653",
-            "3026",
-            "1513",
-            "2385",
             "2455",
-            "2449"
+            "2891",
+            "2892",
+            "3035",
+            "2027",
+            "3532",
+            "6213",
+            "3653"
           ]
         },
         "noRelative": {
-          "grossPct": 3.058,
+          "grossPct": 3.026,
           "costPct": 0.292,
-          "netPct": 2.765,
+          "netPct": 2.734,
           "codes": [
             "4736",
-            "1802",
             "3017",
-            "2454",
             "2455",
             "3034",
-            "2382",
             "4961",
-            "2449",
-            "3044"
+            "4967",
+            "6770",
+            "2618",
+            "2454",
+            "3035"
           ]
         },
         "fullDiv": {
-          "grossPct": 3.511,
-          "costPct": 0.292,
-          "netPct": 3.218,
+          "grossPct": 5.066,
+          "costPct": 0.409,
+          "netPct": 4.657,
           "codes": [
-            "1802",
             "3017",
-            "2454",
-            "3653",
             "2455",
             "4961",
-            "9945",
-            "3026",
+            "3653",
+            "2454",
             "2027",
-            "2637"
+            "6213",
+            "1802",
+            "4736",
+            "2603"
           ]
         }
       }
@@ -801,20 +805,20 @@
       "etf0050GrossPct": -0.992,
       "models": {
         "chip": {
-          "grossPct": 0.915,
-          "costPct": 0.351,
-          "netPct": 0.564,
+          "grossPct": 0.422,
+          "costPct": 0.526,
+          "netPct": -0.105,
           "codes": [
-            "2454",
             "2609",
             "2892",
             "3189",
             "1605",
             "2610",
-            "2618",
-            "3005",
             "9910",
-            "1513"
+            "2379",
+            "2454",
+            "2886",
+            "3338"
           ]
         },
         "fundamental": {
@@ -852,20 +856,20 @@
           ]
         },
         "full": {
-          "grossPct": -1.227,
-          "costPct": 0.526,
-          "netPct": -1.753,
+          "grossPct": 0.066,
+          "costPct": 0.468,
+          "netPct": -0.402,
           "codes": [
             "3189",
             "2609",
-            "2327",
             "3037",
-            "8021",
-            "4916",
-            "2454",
-            "2637",
             "6770",
-            "3005"
+            "6213",
+            "6505",
+            "3035",
+            "8021",
+            "3023",
+            "4916"
           ]
         },
         "noChip": {
@@ -886,54 +890,54 @@
           ]
         },
         "noFundamental": {
-          "grossPct": 1.071,
-          "costPct": 0.585,
-          "netPct": 0.486,
+          "grossPct": 2.537,
+          "costPct": 0.526,
+          "netPct": 2.01,
           "codes": [
             "3189",
             "2609",
             "1605",
             "2610",
-            "2618",
-            "3005",
-            "4916",
             "1326",
-            "2327",
-            "2409"
+            "2409",
+            "3037",
+            "6213",
+            "6505",
+            "2886"
           ]
         },
         "noRelative": {
-          "grossPct": -0.643,
-          "costPct": 0.351,
-          "netPct": -0.994,
+          "grossPct": -2.593,
+          "costPct": 0.292,
+          "netPct": -2.885,
           "codes": [
-            "2454",
             "3189",
             "2609",
-            "3034",
-            "9945",
-            "3005",
+            "2454",
             "2379",
             "4736",
-            "4916",
-            "4961"
+            "4961",
+            "3037",
+            "6770",
+            "2610",
+            "3035"
           ]
         },
         "fullDiv": {
-          "grossPct": 0.358,
-          "costPct": 0.468,
-          "netPct": -0.11,
+          "grossPct": 1.783,
+          "costPct": 0.526,
+          "netPct": 1.256,
           "codes": [
             "3189",
             "2609",
-            "2327",
             "3037",
+            "6770",
+            "6213",
+            "6505",
             "8021",
             "4916",
-            "2454",
-            "2637",
-            "3005",
-            "6505"
+            "2610",
+            "1326"
           ]
         }
       }
@@ -946,20 +950,20 @@
       "etf0050GrossPct": -5.793,
       "models": {
         "chip": {
-          "grossPct": -1.075,
-          "costPct": 0.351,
-          "netPct": -1.426,
+          "grossPct": -0.418,
+          "costPct": 0.409,
+          "netPct": -0.828,
           "codes": [
             "2892",
             "3189",
             "6213",
             "8046",
-            "1477",
-            "3005",
-            "1513",
-            "2353",
             "2379",
-            "2637"
+            "4736",
+            "4961",
+            "9945",
+            "1477",
+            "2357"
           ]
         },
         "fundamental": {
@@ -997,20 +1001,20 @@
           ]
         },
         "full": {
-          "grossPct": -1.051,
+          "grossPct": 0.805,
           "costPct": 0.351,
-          "netPct": -1.402,
+          "netPct": 0.454,
           "codes": [
             "6213",
             "4736",
-            "3034",
             "9945",
-            "3005",
             "2379",
-            "2637",
             "3023",
             "3189",
-            "8021"
+            "6505",
+            "2027",
+            "3034",
+            "2357"
           ]
         },
         "noChip": {
@@ -1031,54 +1035,54 @@
           ]
         },
         "noFundamental": {
-          "grossPct": 0.333,
-          "costPct": 0.468,
-          "netPct": -0.135,
+          "grossPct": 0.316,
+          "costPct": 0.409,
+          "netPct": -0.093,
           "codes": [
             "6213",
-            "1477",
-            "3005",
             "4736",
             "2379",
-            "2637",
-            "3034",
             "9945",
             "1301",
-            "1326"
+            "1326",
+            "2892",
+            "1477",
+            "6505",
+            "2357"
           ]
         },
         "noRelative": {
-          "grossPct": 0.193,
-          "costPct": 0.175,
-          "netPct": 0.017,
+          "grossPct": 0.399,
+          "costPct": 0.351,
+          "netPct": 0.048,
           "codes": [
             "3189",
             "6213",
-            "8046",
-            "3034",
             "4736",
             "9945",
-            "3005",
+            "8046",
             "2379",
-            "2637",
-            "4961"
+            "4961",
+            "3023",
+            "2027",
+            "3034"
           ]
         },
         "fullDiv": {
-          "grossPct": 0.376,
-          "costPct": 0.351,
-          "netPct": 0.025,
+          "grossPct": -0.127,
+          "costPct": 0.409,
+          "netPct": -0.537,
           "codes": [
             "6213",
             "4736",
-            "3034",
             "9945",
-            "3005",
             "2379",
-            "2637",
             "3023",
-            "8021",
-            "6505"
+            "3189",
+            "6505",
+            "2027",
+            "2357",
+            "3005"
           ]
         }
       }
@@ -1091,20 +1095,20 @@
       "etf0050GrossPct": -1.433,
       "models": {
         "chip": {
-          "grossPct": -1.132,
-          "costPct": 0.234,
-          "netPct": -1.366,
+          "grossPct": 0.158,
+          "costPct": 0.409,
+          "netPct": -0.251,
           "codes": [
-            "1513",
             "2353",
             "2379",
             "2892",
             "3034",
             "3189",
             "6214",
-            "8046",
             "1216",
-            "2313"
+            "2313",
+            "2603",
+            "2891"
           ]
         },
         "fundamental": {
@@ -1142,20 +1146,20 @@
           ]
         },
         "full": {
-          "grossPct": -2.246,
-          "costPct": 0.351,
-          "netPct": -2.597,
+          "grossPct": -0.222,
+          "costPct": 0.292,
+          "netPct": -0.514,
           "codes": [
             "3034",
             "3189",
             "2379",
             "2603",
             "2353",
-            "8046",
             "2027",
             "9945",
             "1802",
-            "2368"
+            "3017",
+            "6214"
           ]
         },
         "noChip": {
@@ -1176,9 +1180,9 @@
           ]
         },
         "noFundamental": {
-          "grossPct": -1.725,
-          "costPct": 0.468,
-          "netPct": -2.193,
+          "grossPct": -0.637,
+          "costPct": 0.526,
+          "netPct": -1.164,
           "codes": [
             "2353",
             "2379",
@@ -1187,43 +1191,43 @@
             "2313",
             "2603",
             "6214",
-            "8046",
             "2027",
-            "1513"
+            "1216",
+            "2609"
           ]
         },
         "noRelative": {
-          "grossPct": -0.907,
+          "grossPct": -0.275,
           "costPct": 0.234,
-          "netPct": -1.141,
+          "netPct": -0.509,
           "codes": [
             "3034",
             "3189",
             "2379",
-            "8046",
             "9945",
             "2353",
             "6214",
             "2603",
             "3443",
-            "4736"
+            "4736",
+            "6213"
           ]
         },
         "fullDiv": {
-          "grossPct": -2.998,
-          "costPct": 0.468,
-          "netPct": -3.466,
+          "grossPct": -1.307,
+          "costPct": 0.409,
+          "netPct": -1.717,
           "codes": [
             "3034",
             "3189",
             "2603",
             "2353",
-            "8046",
             "2027",
             "9945",
             "1802",
-            "2368",
-            "3017"
+            "3017",
+            "6214",
+            "8046"
           ]
         }
       }
@@ -1236,20 +1240,20 @@
       "etf0050GrossPct": -2.345,
       "models": {
         "chip": {
-          "grossPct": -0.779,
+          "grossPct": -0.422,
           "costPct": 0.292,
-          "netPct": -1.072,
+          "netPct": -0.715,
           "codes": [
             "2379",
-            "2637",
             "3189",
             "4961",
-            "8046",
             "2313",
             "2451",
             "2603",
             "2882",
-            "2892"
+            "2892",
+            "5880",
+            "9945"
           ]
         },
         "fundamental": {
@@ -1287,20 +1291,20 @@
           ]
         },
         "full": {
-          "grossPct": -0.816,
-          "costPct": 0.351,
-          "netPct": -1.167,
+          "grossPct": -0.488,
+          "costPct": 0.292,
+          "netPct": -0.781,
           "codes": [
             "2451",
             "2027",
             "2603",
             "2615",
-            "2637",
             "3189",
             "4961",
-            "8046",
             "3029",
-            "6214"
+            "6214",
+            "2637",
+            "1802"
           ]
         },
         "noChip": {
@@ -1321,54 +1325,54 @@
           ]
         },
         "noFundamental": {
-          "grossPct": 0.115,
-          "costPct": 0.468,
-          "netPct": -0.353,
+          "grossPct": 0.163,
+          "costPct": 0.409,
+          "netPct": -0.247,
           "codes": [
-            "2637",
             "2892",
             "2451",
             "2603",
             "3029",
             "5880",
             "9945",
-            "1477",
             "2027",
-            "6112"
+            "2637",
+            "6112",
+            "6214"
           ]
         },
         "noRelative": {
-          "grossPct": -2.222,
-          "costPct": 0.292,
-          "netPct": -2.515,
+          "grossPct": -1.863,
+          "costPct": 0.351,
+          "netPct": -2.214,
           "codes": [
             "3189",
-            "8046",
             "4961",
             "2451",
+            "8046",
             "2027",
             "2603",
             "3037",
             "3443",
-            "4958",
-            "2379"
+            "2379",
+            "4566"
           ]
         },
         "fullDiv": {
-          "grossPct": -0.948,
-          "costPct": 0.292,
-          "netPct": -1.24,
+          "grossPct": -1.446,
+          "costPct": 0.234,
+          "netPct": -1.68,
           "codes": [
             "2451",
             "2027",
             "2603",
             "2615",
             "3189",
-            "8046",
             "3029",
             "6214",
-            "1477",
-            "1802"
+            "1802",
+            "8046",
+            "3037"
           ]
         }
       }
@@ -1381,20 +1385,20 @@
       "etf0050GrossPct": -6.388,
       "models": {
         "chip": {
-          "grossPct": -8.194,
+          "grossPct": -7.628,
           "costPct": 0.234,
-          "netPct": -8.428,
+          "netPct": -7.862,
           "codes": [
             "2603",
             "3034",
             "4961",
             "5880",
             "2379",
-            "2637",
             "1503",
             "1802",
-            "2313",
-            "2451"
+            "2451",
+            "2882",
+            "3443"
           ]
         },
         "fundamental": {
@@ -1432,9 +1436,9 @@
           ]
         },
         "full": {
-          "grossPct": -7.489,
+          "grossPct": -7.788,
           "costPct": 0.234,
-          "netPct": -7.723,
+          "netPct": -8.022,
           "codes": [
             "2603",
             "1802",
@@ -1445,7 +1449,7 @@
             "2609",
             "4961",
             "2451",
-            "2637"
+            "3005"
           ]
         },
         "noChip": {
@@ -1466,26 +1470,26 @@
           ]
         },
         "noFundamental": {
-          "grossPct": -6.104,
+          "grossPct": -6.93,
           "costPct": 0.351,
-          "netPct": -6.455,
+          "netPct": -7.281,
           "codes": [
             "2603",
             "2379",
             "5880",
             "1802",
-            "1216",
             "2609",
             "3029",
             "2615",
-            "2637",
-            "2882"
+            "2882",
+            "3443",
+            "9945"
           ]
         },
         "noRelative": {
           "grossPct": -8.744,
-          "costPct": 0.234,
-          "netPct": -8.978,
+          "costPct": 0.175,
+          "netPct": -8.92,
           "codes": [
             "2603",
             "4961",
@@ -1500,9 +1504,9 @@
           ]
         },
         "fullDiv": {
-          "grossPct": -7.954,
+          "grossPct": -8.063,
           "costPct": 0.292,
-          "netPct": -8.247,
+          "netPct": -8.355,
           "codes": [
             "2603",
             "1802",
@@ -1513,7 +1517,7 @@
             "3005",
             "3029",
             "3017",
-            "6491"
+            "4566"
           ]
         }
       }
@@ -1527,8 +1531,8 @@
       "models": {
         "chip": {
           "grossPct": 2.112,
-          "costPct": 0.234,
-          "netPct": 1.878,
+          "costPct": 0.175,
+          "netPct": 1.936,
           "codes": [
             "2002",
             "2603",
@@ -1612,8 +1616,8 @@
         },
         "noFundamental": {
           "grossPct": -0.464,
-          "costPct": 0.468,
-          "netPct": -0.932,
+          "costPct": 0.409,
+          "netPct": -0.874,
           "codes": [
             "4961",
             "2002",
@@ -1662,12 +1666,302 @@
           ]
         }
       }
+    },
+    {
+      "signalDate": "2026-11-13",
+      "entryDate": "2026-11-16",
+      "exitDate": "2026-11-23",
+      "eligible": 177,
+      "etf0050GrossPct": -9.798,
+      "models": {
+        "chip": {
+          "grossPct": -7.912,
+          "costPct": 0.234,
+          "netPct": -8.146,
+          "codes": [
+            "1476",
+            "2002",
+            "2379",
+            "5880",
+            "9945",
+            "1802",
+            "2451",
+            "2881",
+            "3034",
+            "2317"
+          ]
+        },
+        "fundamental": {
+          "grossPct": -14.719,
+          "costPct": 0,
+          "netPct": -14.719,
+          "codes": [
+            "1590",
+            "1723",
+            "1795",
+            "1802",
+            "2027",
+            "2049",
+            "2327",
+            "2337",
+            "2344",
+            "2360"
+          ]
+        },
+        "relative": {
+          "grossPct": -13.581,
+          "costPct": 0.526,
+          "netPct": -14.108,
+          "codes": [
+            "1326",
+            "1476",
+            "1477",
+            "1519",
+            "2313",
+            "2368",
+            "2454",
+            "2492",
+            "2605",
+            "3008"
+          ]
+        },
+        "full": {
+          "grossPct": -6.254,
+          "costPct": 0.234,
+          "netPct": -6.488,
+          "codes": [
+            "1802",
+            "3661",
+            "1476",
+            "2379",
+            "2605",
+            "3034",
+            "2451",
+            "4961",
+            "1477",
+            "2615"
+          ]
+        },
+        "noChip": {
+          "grossPct": -16.401,
+          "costPct": 0.585,
+          "netPct": -16.986,
+          "codes": [
+            "2605",
+            "3017",
+            "3443",
+            "3661",
+            "6442",
+            "1590",
+            "1802",
+            "2368",
+            "2383",
+            "2472"
+          ]
+        },
+        "noFundamental": {
+          "grossPct": -8.223,
+          "costPct": 0.292,
+          "netPct": -8.515,
+          "codes": [
+            "1476",
+            "2379",
+            "9945",
+            "1477",
+            "1802",
+            "3034",
+            "3661",
+            "5880",
+            "2881",
+            "4961"
+          ]
+        },
+        "noRelative": {
+          "grossPct": -8.294,
+          "costPct": 0.117,
+          "netPct": -8.411,
+          "codes": [
+            "1802",
+            "2451",
+            "2615",
+            "2379",
+            "3034",
+            "3661",
+            "6446",
+            "1476",
+            "4566",
+            "4961"
+          ]
+        },
+        "fullDiv": {
+          "grossPct": -11.611,
+          "costPct": 0.351,
+          "netPct": -11.962,
+          "codes": [
+            "1802",
+            "3661",
+            "1476",
+            "2379",
+            "2605",
+            "1477",
+            "2615",
+            "3017",
+            "2455",
+            "6446"
+          ]
+        }
+      }
+    },
+    {
+      "signalDate": "2026-11-20",
+      "entryDate": "2026-11-23",
+      "exitDate": "2026-11-30",
+      "eligible": 177,
+      "etf0050GrossPct": 11.379,
+      "models": {
+        "chip": {
+          "grossPct": 7.474,
+          "costPct": 0.351,
+          "netPct": 7.123,
+          "codes": [
+            "4961",
+            "5880",
+            "9945",
+            "1476",
+            "3029",
+            "1477",
+            "1802",
+            "3006",
+            "3406",
+            "3661"
+          ]
+        },
+        "fundamental": {
+          "grossPct": 15.147,
+          "costPct": 0.234,
+          "netPct": 14.913,
+          "codes": [
+            "1802",
+            "2027",
+            "2049",
+            "2059",
+            "2301",
+            "2308",
+            "2327",
+            "2330",
+            "2337",
+            "2344"
+          ]
+        },
+        "relative": {
+          "grossPct": 4.498,
+          "costPct": 0.526,
+          "netPct": 3.971,
+          "codes": [
+            "2451",
+            "1402",
+            "1477",
+            "2002",
+            "2356",
+            "2385",
+            "2707",
+            "2727",
+            "2884",
+            "2886"
+          ]
+        },
+        "full": {
+          "grossPct": 6.726,
+          "costPct": 0.234,
+          "netPct": 6.492,
+          "codes": [
+            "9945",
+            "4961",
+            "3029",
+            "4736",
+            "1476",
+            "1477",
+            "2451",
+            "1802",
+            "6782",
+            "3661"
+          ]
+        },
+        "noChip": {
+          "grossPct": 4.719,
+          "costPct": 0.585,
+          "netPct": 4.134,
+          "codes": [
+            "2451",
+            "3023",
+            "6782",
+            "2330",
+            "4736",
+            "9945",
+            "1723",
+            "2542",
+            "3034",
+            "4967"
+          ]
+        },
+        "noFundamental": {
+          "grossPct": 5.341,
+          "costPct": 0.234,
+          "netPct": 5.107,
+          "codes": [
+            "4961",
+            "5880",
+            "9945",
+            "1476",
+            "1477",
+            "3029",
+            "2451",
+            "4736",
+            "1216",
+            "1802"
+          ]
+        },
+        "noRelative": {
+          "grossPct": 6.967,
+          "costPct": 0.234,
+          "netPct": 6.733,
+          "codes": [
+            "9945",
+            "4961",
+            "1802",
+            "3661",
+            "6446",
+            "3029",
+            "4736",
+            "1476",
+            "3006",
+            "2379"
+          ]
+        },
+        "fullDiv": {
+          "grossPct": 7.551,
+          "costPct": 0.409,
+          "netPct": 7.141,
+          "codes": [
+            "9945",
+            "4961",
+            "3029",
+            "4736",
+            "1476",
+            "1477",
+            "2451",
+            "1802",
+            "6782",
+            "2472"
+          ]
+        }
+      }
     }
   ],
   "baseline": {
     "name": "0050",
-    "cumulativePct": -12.238,
-    "maxWeeklyDrawdownPct": -16.818,
+    "cumulativePct": -11.829,
+    "maxWeeklyDrawdownPct": -24.968,
     "gross": true,
     "includesDividends": false
   },
