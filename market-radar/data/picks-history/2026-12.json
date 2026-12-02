@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "month": "2026-12",
+  "days": [
+    {
+      "date": "2026-12-02",
+      "firstCapturedAt": "2026-12-02T09:23:25.745Z",
+      "publishedPicksAt": "2026-12-02T09:23:22.697Z",
+      "benchmark0050": {
+        "close": 97.3,
+        "date": "2026-12-02"
+      },
+      "indexPct": -0.69,
+      "marketBreadth": 22.3,
+      "sourceDates": {
+        "prices": "2026-12-02",
+        "chip": "2026-12-02",
+        "earnings": "2026-12-02T09:23:18.173Z",
+        "news": "2026-12-02T09:23:18.057Z",
+        "macro": "2026-12-02T09:23:22.697Z"
+      },
+      "rule": "籌碼45＋基本面35＋相對強弱與流動性20；已進行短期歷史近似回測，但尚無完整樣本外驗證；此分數是研究排序，不是報酬預測。",
+      "selectedCount": 10,
+      "selected": [
+        {
+          "code": "4105",
+          "name": "東洋",
+          "rank": 1,
+          "sector": "醫療／生技／醫材",
+          "score": 81,
+          "components": {
+            "institutional": 35,
+            "financial": 32,
+            "relativeAction": 14
+          },
+          "close": 80.9,
+          "market": "上櫃",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-02"
+        },
+        {
+          "code": "5904",
+          "name": "寶雅*",
+          "rank": 2,
+          "sector": "零售／食品／觀光",
+          "score": 79,
+          "components": {
+            "institutional": 35,
+            "financial": 30,
+            "relativeAction": 14
+          },
+          "close": 70.7,
+          "market": "上櫃",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-02"
+        },
+        {
+          "code": "4147",
+          "name": "中裕",
+          "rank": 3,
+          "sector": "醫療／生技／醫材",
+          "score": 75,
+          "components": {
+            "institutional": 38,
+            "financial": 17,
+            "relativeAction": 20
+          },
+          "close": 55.9,
+          "market": "上櫃",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-02"
+        },
+        {
+          "code": "6510",
+          "name": "精測",
+          "rank": 4,
+          "sector": "封裝／半導體設備／測試",
+          "score": 71,
+          "components": {
+            "institutional": 30,
+            "financial": 35,
+            "relativeAction": 6
+          },
+          "close": 2700,
+          "market": "上櫃",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-02"
+        },
+        {
+          "code": "3260",
+          "name": "威剛",
+          "rank": 5,
+          "sector": "記憶體／儲存",
+          "score": 69,
+          "components": {
+            "institutional": 28,
+            "financial": 35,
+            "relativeAction": 6
+          },
+          "close": 273.5,
+          "market": "上櫃",
+          "status": "持續追蹤",
+          "sourcePriceDate": "2026-12-02"
+        },
+        {
+          "code": "6223",
+          "name": "旺矽",
+          "rank": 6,
+          "sector": "封裝／半導體設備／測試",
+          "score": 69,
+          "components": {
+            "institutional": 28,
+            "financial": 35,
+            "relativeAction": 6
+          },
+          "close": 4600,
+          "market": "上櫃",
+          "status": "持續追蹤",
+          "sourcePriceDate": "2026-12-02"
+        },
+        {
+          "code": "8299",
+          "name": "群聯",
+          "rank": 7,
+          "sector": "記憶體／儲存",
+          "score": 69,
+          "components": {
+            "institutional": 28,
+            "financial": 35,
+            "relativeAction": 6
+          },
+          "close": 1770,
+          "market": "上櫃",
+          "status": "持續追蹤",
+          "sourcePriceDate": "2026-12-02"
+        },
+        {
+          "code": "5903",
+          "name": "全家",
+          "rank": 8,
+          "sector": "零售／食品／觀光",
+          "score": 64,
+          "components": {
+            "institutional": 34,
+            "financial": 19,
+            "relativeAction": 11
+          },
+          "close": 191.5,
+          "market": "上櫃",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-02"
+        },
+        {
+          "code": "1815",
+          "name": "富喬",
+          "rank": 9,
+          "sector": "PCB／CCL／ABF",
+          "score": 62,
+          "components": {
+            "institutional": 21,
+            "financial": 35,
+            "relativeAction": 6
+          },
+          "close": 120.5,
+          "market": "上櫃",
+          "status": "持續追蹤",
+          "sourcePriceDate": "2026-12-02"
+        },
+        {
+          "code": "3693",
+          "name": "營邦",
+          "rank": 10,
+          "sector": "AI 伺服器／機櫃",
+          "score": 60,
+          "components": {
+            "institutional": 19,
+            "financial": 35,
+            "relativeAction": 6
+          },
+          "close": 501,
+          "market": "上櫃",
+          "status": "持續追蹤",
+          "sourcePriceDate": "2026-12-02"
+        }
+      ],
+      "note": "Append-only historical research observation. Not a trade or performance claim."
+    }
+  ]
+}
