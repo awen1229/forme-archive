@@ -550,6 +550,189 @@
         }
       ],
       "note": "Append-only historical research observation. Not a trade or performance claim."
+    },
+    {
+      "date": "2026-12-07",
+      "firstCapturedAt": "2026-12-08T00:45:50.487Z",
+      "publishedPicksAt": "2026-12-08T00:45:45.357Z",
+      "benchmark0050": {
+        "close": 91.65,
+        "date": "2026-12-07"
+      },
+      "indexPct": 5.07,
+      "marketBreadth": 10.6,
+      "sourceDates": {
+        "prices": "2026-12-07",
+        "chip": "2026-12-07",
+        "earnings": "2026-12-08T00:45:37.764Z",
+        "news": "2026-12-08T00:45:37.631Z",
+        "macro": "2026-12-08T00:45:45.357Z"
+      },
+      "rule": "籌碼45＋基本面35＋相對強弱與流動性20；已進行短期歷史近似回測，但尚無完整樣本外驗證；此分數是研究排序，不是報酬預測。",
+      "selectedCount": 10,
+      "selected": [
+        {
+          "code": "2542",
+          "name": "興富發",
+          "rank": 1,
+          "sector": "營建／資產／建材",
+          "score": 83,
+          "components": {
+            "institutional": 45,
+            "financial": 32,
+            "relativeAction": 6
+          },
+          "close": 37.95,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-07"
+        },
+        {
+          "code": "3260",
+          "name": "威剛",
+          "rank": 2,
+          "sector": "記憶體／儲存",
+          "score": 81,
+          "components": {
+            "institutional": 40,
+            "financial": 35,
+            "relativeAction": 6
+          },
+          "close": 269,
+          "market": "上櫃",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-07"
+        },
+        {
+          "code": "2610",
+          "name": "華航",
+          "rank": 3,
+          "sector": "航運／航空運輸",
+          "score": 80,
+          "components": {
+            "institutional": 45,
+            "financial": 24,
+            "relativeAction": 11
+          },
+          "close": 21.15,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-07"
+        },
+        {
+          "code": "3023",
+          "name": "信邦",
+          "rank": 4,
+          "sector": "散熱／電源／機構件",
+          "score": 79,
+          "components": {
+            "institutional": 33,
+            "financial": 35,
+            "relativeAction": 11
+          },
+          "close": 286,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-07"
+        },
+        {
+          "code": "6782",
+          "name": "視陽",
+          "rank": 5,
+          "sector": "醫療／生技／醫材",
+          "score": 79,
+          "components": {
+            "institutional": 38,
+            "financial": 35,
+            "relativeAction": 6
+          },
+          "close": 315.5,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-07"
+        },
+        {
+          "code": "1477",
+          "name": "聚陽",
+          "rank": 6,
+          "sector": "紡織／運動／戶外",
+          "score": 78,
+          "components": {
+            "institutional": 45,
+            "financial": 27,
+            "relativeAction": 6
+          },
+          "close": 249.5,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-07"
+        },
+        {
+          "code": "3661",
+          "name": "世芯-KY",
+          "rank": 7,
+          "sector": "先進製程／IC 設計",
+          "score": 77,
+          "components": {
+            "institutional": 36,
+            "financial": 35,
+            "relativeAction": 6
+          },
+          "close": 4085,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-07"
+        },
+        {
+          "code": "2609",
+          "name": "陽明",
+          "rank": 8,
+          "sector": "航運／航空運輸",
+          "score": 76,
+          "components": {
+            "institutional": 38,
+            "financial": 32,
+            "relativeAction": 6
+          },
+          "close": 56.7,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-07"
+        },
+        {
+          "code": "3443",
+          "name": "創意",
+          "rank": 9,
+          "sector": "先進製程／IC 設計",
+          "score": 75,
+          "components": {
+            "institutional": 34,
+            "financial": 35,
+            "relativeAction": 6
+          },
+          "close": 6460,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-07"
+        },
+        {
+          "code": "4916",
+          "name": "事欣科",
+          "rank": 10,
+          "sector": "國防／航太／無人機",
+          "score": 75,
+          "components": {
+            "institutional": 34,
+            "financial": 35,
+            "relativeAction": 6
+          },
+          "close": 103,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-07"
+        }
+      ],
+      "note": "Append-only historical research observation. Not a trade or performance claim."
     }
   ]
 }
