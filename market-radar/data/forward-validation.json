@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "status": "collecting",
-  "generatedAt": "2026-12-08T23:58:34.259Z",
-  "asOf": "2026-12-08",
+  "generatedAt": "2026-12-10T01:43:55.755Z",
+  "asOf": "2026-12-09",
   "firstRecordedSignal": "2026-11-17",
-  "lastRecordedSignal": "2026-12-08",
-  "observations": 15,
+  "lastRecordedSignal": "2026-12-09",
+  "observations": 16,
   "horizons": {
     "5": {
       "completedCohorts": 0,
@@ -17,7 +17,7 @@
       "meanTopBottomSpreadPpt": null,
       "firstSignal": null,
       "lastSignal": null,
-      "pendingCohorts": 5,
+      "pendingCohorts": 6,
       "incompleteCohorts": 10,
       "recentIncomplete": [
         {
@@ -68,7 +68,7 @@
       "meanTopBottomSpreadPpt": null,
       "firstSignal": null,
       "lastSignal": null,
-      "pendingCohorts": 15,
+      "pendingCohorts": 16,
       "incompleteCohorts": 0,
       "recentIncomplete": [],
       "latestCompleted": null
@@ -83,7 +83,7 @@
       "meanTopBottomSpreadPpt": null,
       "firstSignal": null,
       "lastSignal": null,
-      "pendingCohorts": 15,
+      "pendingCohorts": 16,
       "incompleteCohorts": 0,
       "recentIncomplete": [],
       "latestCompleted": null
