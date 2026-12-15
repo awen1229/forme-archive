@@ -2,13 +2,14 @@
   "schema": 2,
   "status": "exploratory_partial_pit",
   "study": "MARKET RADAR historical 45/35/20 factor ablation",
-  "asOf": "2026-12-07",
-  "producedAt": "2026-12-08T02:59:14.495Z",
+  "asOf": "2026-12-15",
+  "producedAt": "2026-12-15T10:49:31.560Z",
   "period": {
     "firstSignal": "2026-09-04",
-    "lastExit": "2026-12-07",
-    "weeks": 13,
+    "lastExit": "2026-12-15",
+    "weeks": 14,
     "qualifyingPerWeek": [
+      177,
       177,
       177,
       177,
@@ -97,7 +98,7 @@
       }
     },
     "marketDown": {
-      "weeks": 10,
+      "weeks": 11,
       "signalDates": [
         "2026-09-04",
         "2026-09-18",
@@ -108,114 +109,115 @@
         "2026-10-30",
         "2026-11-06",
         "2026-11-13",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-04"
       ],
       "strategies": {
         "fullDiv": {
-          "weeks": 10,
-          "meanWeeklyNetPct": -2.599,
-          "meanWeeklyExcessVs0050Ppt": 0.998,
-          "beat0050Weeks": 5
+          "weeks": 11,
+          "meanWeeklyNetPct": -2.482,
+          "meanWeeklyExcessVs0050Ppt": 1.448,
+          "beat0050Weeks": 6
         },
         "full": {
-          "weeks": 10,
-          "meanWeeklyNetPct": -1.846,
-          "meanWeeklyExcessVs0050Ppt": 1.751,
-          "beat0050Weeks": 8
+          "weeks": 11,
+          "meanWeeklyNetPct": -1.825,
+          "meanWeeklyExcessVs0050Ppt": 2.105,
+          "beat0050Weeks": 9
         },
         "chip": {
-          "weeks": 10,
-          "meanWeeklyNetPct": -2.472,
-          "meanWeeklyExcessVs0050Ppt": 1.125,
-          "beat0050Weeks": 7
+          "weeks": 11,
+          "meanWeeklyNetPct": -2.28,
+          "meanWeeklyExcessVs0050Ppt": 1.65,
+          "beat0050Weeks": 8
         },
         "fundamental": {
-          "weeks": 10,
-          "meanWeeklyNetPct": -5.894,
-          "meanWeeklyExcessVs0050Ppt": -2.298,
+          "weeks": 11,
+          "meanWeeklyNetPct": -6.228,
+          "meanWeeklyExcessVs0050Ppt": -2.299,
           "beat0050Weeks": 2
         },
         "relative": {
-          "weeks": 10,
-          "meanWeeklyNetPct": -4.135,
-          "meanWeeklyExcessVs0050Ppt": -0.538,
-          "beat0050Weeks": 5
+          "weeks": 11,
+          "meanWeeklyNetPct": -4.268,
+          "meanWeeklyExcessVs0050Ppt": -0.339,
+          "beat0050Weeks": 6
         }
       }
     }
   },
   "metrics": {
     "chip": {
-      "cumulativePct": -14.424,
+      "cumulativePct": -14.731,
       "maxWeeklyDrawdownPct": -17.466,
       "positiveWeeks": 4,
-      "beat0050Weeks": 7,
-      "estimatedTotalTradingCostPpt": 3.945,
-      "grossTurnover": 14,
-      "annualizedWeeklySharpe0Cash": -1.97
+      "beat0050Weeks": 8,
+      "estimatedTotalTradingCostPpt": 4.354,
+      "grossTurnover": 15.4,
+      "annualizedWeeklySharpe0Cash": -1.95
     },
     "fundamental": {
-      "cumulativePct": -31.855,
-      "maxWeeklyDrawdownPct": -38.24,
+      "cumulativePct": -38.375,
+      "maxWeeklyDrawdownPct": -38.375,
       "positiveWeeks": 3,
       "beat0050Weeks": 4,
       "estimatedTotalTradingCostPpt": 0.962,
       "grossTurnover": 3.8,
-      "annualizedWeeklySharpe0Cash": -2.51
+      "annualizedWeeklySharpe0Cash": -3.01
     },
     "relative": {
-      "cumulativePct": -26.844,
-      "maxWeeklyDrawdownPct": -27.132,
-      "positiveWeeks": 5,
-      "beat0050Weeks": 6,
-      "estimatedTotalTradingCostPpt": 6.46,
-      "grossTurnover": 22.6,
-      "annualizedWeeklySharpe0Cash": -2.9
-    },
-    "full": {
-      "cumulativePct": -6.354,
-      "maxWeeklyDrawdownPct": -15.55,
-      "positiveWeeks": 6,
-      "beat0050Weeks": 9,
-      "estimatedTotalTradingCostPpt": 4.062,
-      "grossTurnover": 14.4,
-      "annualizedWeeklySharpe0Cash": -0.76
-    },
-    "noChip": {
-      "cumulativePct": -35.918,
-      "maxWeeklyDrawdownPct": -35.918,
-      "positiveWeeks": 3,
-      "beat0050Weeks": 4,
-      "estimatedTotalTradingCostPpt": 6.168,
-      "grossTurnover": 21.6,
-      "annualizedWeeklySharpe0Cash": -3.98
-    },
-    "noFundamental": {
-      "cumulativePct": -8.924,
-      "maxWeeklyDrawdownPct": -17.178,
-      "positiveWeeks": 6,
-      "beat0050Weeks": 9,
-      "estimatedTotalTradingCostPpt": 4.881,
-      "grossTurnover": 17.2,
-      "annualizedWeeklySharpe0Cash": -1.15
-    },
-    "noRelative": {
-      "cumulativePct": -15.182,
-      "maxWeeklyDrawdownPct": -22.292,
+      "cumulativePct": -30.942,
+      "maxWeeklyDrawdownPct": -31.214,
       "positiveWeeks": 5,
       "beat0050Weeks": 7,
-      "estimatedTotalTradingCostPpt": 3.067,
-      "grossTurnover": 11,
-      "annualizedWeeklySharpe0Cash": -1.96
+      "estimatedTotalTradingCostPpt": 7.045,
+      "grossTurnover": 24.6,
+      "annualizedWeeklySharpe0Cash": -3.3
+    },
+    "full": {
+      "cumulativePct": -7.861,
+      "maxWeeklyDrawdownPct": -15.55,
+      "positiveWeeks": 6,
+      "beat0050Weeks": 10,
+      "estimatedTotalTradingCostPpt": 4.472,
+      "grossTurnover": 15.8,
+      "annualizedWeeklySharpe0Cash": -0.95
+    },
+    "noChip": {
+      "cumulativePct": -40.136,
+      "maxWeeklyDrawdownPct": -40.136,
+      "positiveWeeks": 3,
+      "beat0050Weeks": 5,
+      "estimatedTotalTradingCostPpt": 6.753,
+      "grossTurnover": 23.6,
+      "annualizedWeeklySharpe0Cash": -4.4
+    },
+    "noFundamental": {
+      "cumulativePct": -8.494,
+      "maxWeeklyDrawdownPct": -17.178,
+      "positiveWeeks": 7,
+      "beat0050Weeks": 10,
+      "estimatedTotalTradingCostPpt": 5.29,
+      "grossTurnover": 18.6,
+      "annualizedWeeklySharpe0Cash": -1.05
+    },
+    "noRelative": {
+      "cumulativePct": -15.066,
+      "maxWeeklyDrawdownPct": -22.292,
+      "positiveWeeks": 6,
+      "beat0050Weeks": 8,
+      "estimatedTotalTradingCostPpt": 3.418,
+      "grossTurnover": 12.2,
+      "annualizedWeeklySharpe0Cash": -1.87
     },
     "fullDiv": {
-      "cumulativePct": -13.41,
+      "cumulativePct": -14.544,
       "maxWeeklyDrawdownPct": -21.302,
       "positiveWeeks": 5,
-      "beat0050Weeks": 6,
-      "estimatedTotalTradingCostPpt": 4.588,
-      "grossTurnover": 16.2,
-      "annualizedWeeklySharpe0Cash": -1.42
+      "beat0050Weeks": 7,
+      "estimatedTotalTradingCostPpt": 4.998,
+      "grossTurnover": 17.6,
+      "annualizedWeeklySharpe0Cash": -1.51
     }
   },
   "weekly": [
@@ -2103,12 +2105,157 @@
           ]
         }
       }
+    },
+    {
+      "signalDate": "2026-12-04",
+      "entryDate": "2026-12-07",
+      "exitDate": "2026-12-15",
+      "eligible": 177,
+      "etf0050GrossPct": -7.256,
+      "models": {
+        "chip": {
+          "grossPct": 0.051,
+          "costPct": 0.409,
+          "netPct": -0.359,
+          "codes": [
+            "2610",
+            "1476",
+            "3661",
+            "1477",
+            "2542",
+            "2548",
+            "2609",
+            "8454",
+            "5522",
+            "1514"
+          ]
+        },
+        "fundamental": {
+          "grossPct": -9.568,
+          "costPct": 0,
+          "netPct": -9.568,
+          "codes": [
+            "1537",
+            "1802",
+            "2027",
+            "2049",
+            "2059",
+            "2301",
+            "2308",
+            "2327",
+            "2330",
+            "2337"
+          ]
+        },
+        "relative": {
+          "grossPct": -5.017,
+          "costPct": 0.585,
+          "netPct": -5.602,
+          "codes": [
+            "1590",
+            "2027",
+            "2049",
+            "2480",
+            "2548",
+            "2880",
+            "2884",
+            "2892",
+            "3026",
+            "3029"
+          ]
+        },
+        "full": {
+          "grossPct": -1.2,
+          "costPct": 0.409,
+          "netPct": -1.609,
+          "codes": [
+            "3661",
+            "6782",
+            "3443",
+            "2027",
+            "2480",
+            "3029",
+            "2542",
+            "2609",
+            "4961",
+            "9945"
+          ]
+        },
+        "noChip": {
+          "grossPct": -5.996,
+          "costPct": 0.585,
+          "netPct": -6.581,
+          "codes": [
+            "2027",
+            "2049",
+            "2480",
+            "3443",
+            "3661",
+            "6213",
+            "6782",
+            "1590",
+            "3026",
+            "4583"
+          ]
+        },
+        "noFundamental": {
+          "grossPct": 0.882,
+          "costPct": 0.409,
+          "netPct": 0.472,
+          "codes": [
+            "3661",
+            "2548",
+            "2610",
+            "3029",
+            "6782",
+            "1476",
+            "4961",
+            "6214",
+            "2542",
+            "2609"
+          ]
+        },
+        "noRelative": {
+          "grossPct": 0.488,
+          "costPct": 0.351,
+          "netPct": 0.137,
+          "codes": [
+            "3661",
+            "2542",
+            "2609",
+            "2610",
+            "4916",
+            "6782",
+            "9945",
+            "1476",
+            "3023",
+            "2605"
+          ]
+        },
+        "fullDiv": {
+          "grossPct": -0.9,
+          "costPct": 0.409,
+          "netPct": -1.309,
+          "codes": [
+            "3661",
+            "6782",
+            "3443",
+            "2027",
+            "2480",
+            "3029",
+            "2542",
+            "2609",
+            "9945",
+            "1476"
+          ]
+        }
+      }
     }
   ],
   "baseline": {
     "name": "0050",
-    "cumulativePct": -16.606,
-    "maxWeeklyDrawdownPct": -24.968,
+    "cumulativePct": -22.657,
+    "maxWeeklyDrawdownPct": -26.693,
     "gross": true,
     "includesDividends": false
   },
