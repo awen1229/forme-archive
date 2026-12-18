@@ -2014,6 +2014,189 @@
         }
       ],
       "note": "Append-only historical research observation. Not a trade or performance claim."
+    },
+    {
+      "date": "2026-12-18",
+      "firstCapturedAt": "2026-12-18T16:55:23.736Z",
+      "publishedPicksAt": "2026-12-18T16:55:20.147Z",
+      "benchmark0050": {
+        "close": 90,
+        "date": "2026-12-18"
+      },
+      "indexPct": 0.44,
+      "marketBreadth": 54.5,
+      "sourceDates": {
+        "prices": "2026-12-18",
+        "chip": "2026-12-18",
+        "earnings": "2026-12-18T16:55:12.104Z",
+        "news": "2026-12-18T16:55:11.957Z",
+        "macro": "2026-12-18T16:55:20.147Z"
+      },
+      "rule": "籌碼45＋基本面35＋相對強弱與流動性20；已進行短期歷史近似回測，但尚無完整樣本外驗證；此分數是研究排序，不是報酬預測。",
+      "selectedCount": 10,
+      "selected": [
+        {
+          "code": "2542",
+          "name": "興富發",
+          "rank": 1,
+          "sector": "營建／資產／建材",
+          "score": 97,
+          "components": {
+            "institutional": 45,
+            "financial": 35,
+            "relativeAction": 17
+          },
+          "close": 38.45,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-18"
+        },
+        {
+          "code": "3661",
+          "name": "世芯-KY",
+          "rank": 2,
+          "sector": "先進製程／IC 設計",
+          "score": 93,
+          "components": {
+            "institutional": 41,
+            "financial": 35,
+            "relativeAction": 17
+          },
+          "close": 4585,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-18"
+        },
+        {
+          "code": "6782",
+          "name": "視陽",
+          "rank": 3,
+          "sector": "醫療／生技／醫材",
+          "score": 90,
+          "components": {
+            "institutional": 38,
+            "financial": 35,
+            "relativeAction": 17
+          },
+          "close": 346.5,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-18"
+        },
+        {
+          "code": "1795",
+          "name": "美時",
+          "rank": 4,
+          "sector": "醫療／生技／醫材",
+          "score": 89,
+          "components": {
+            "institutional": 34,
+            "financial": 35,
+            "relativeAction": 20
+          },
+          "close": 176.5,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-18"
+        },
+        {
+          "code": "1519",
+          "name": "華城",
+          "rank": 5,
+          "sector": "重電／電網／電纜",
+          "score": 84,
+          "components": {
+            "institutional": 29,
+            "financial": 35,
+            "relativeAction": 20
+          },
+          "close": 617,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-18"
+        },
+        {
+          "code": "2609",
+          "name": "陽明",
+          "rank": 6,
+          "sector": "航運／航空運輸",
+          "score": 84,
+          "components": {
+            "institutional": 38,
+            "financial": 35,
+            "relativeAction": 11
+          },
+          "close": 58.7,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-18"
+        },
+        {
+          "code": "3706",
+          "name": "神達",
+          "rank": 7,
+          "sector": "AI 伺服器／機櫃",
+          "score": 84,
+          "components": {
+            "institutional": 38,
+            "financial": 29,
+            "relativeAction": 17
+          },
+          "close": 65.3,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-18"
+        },
+        {
+          "code": "4961",
+          "name": "天鈺",
+          "rank": 8,
+          "sector": "先進製程／IC 設計",
+          "score": 84,
+          "components": {
+            "institutional": 35,
+            "financial": 32,
+            "relativeAction": 17
+          },
+          "close": 182,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-18"
+        },
+        {
+          "code": "1477",
+          "name": "聚陽",
+          "rank": 9,
+          "sector": "紡織／運動／戶外",
+          "score": 82,
+          "components": {
+            "institutional": 38,
+            "financial": 30,
+            "relativeAction": 14
+          },
+          "close": 300,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-18"
+        },
+        {
+          "code": "2049",
+          "name": "上銀",
+          "rank": 10,
+          "sector": "工業自動化／機器人",
+          "score": 81,
+          "components": {
+            "institutional": 26,
+            "financial": 35,
+            "relativeAction": 20
+          },
+          "close": 348,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-18"
+        }
+      ],
+      "note": "Append-only historical research observation. Not a trade or performance claim."
     }
   ]
 }
