@@ -2929,6 +2929,189 @@
         }
       ],
       "note": "Append-only historical research observation. Not a trade or performance claim."
+    },
+    {
+      "date": "2026-12-28",
+      "firstCapturedAt": "2026-12-28T21:42:06.258Z",
+      "publishedPicksAt": "2026-12-28T21:41:27.951Z",
+      "benchmark0050": {
+        "close": 88.85,
+        "date": "2026-12-28"
+      },
+      "indexPct": 0.45,
+      "marketBreadth": 29.7,
+      "sourceDates": {
+        "prices": "2026-12-28",
+        "chip": "2026-12-28",
+        "earnings": "2026-12-28T21:41:22.118Z",
+        "news": "2026-12-28T21:41:21.974Z",
+        "macro": "2026-12-28T21:41:27.951Z"
+      },
+      "rule": "籌碼45＋基本面35＋相對強弱與流動性20；已進行短期歷史近似回測，但尚無完整樣本外驗證；此分數是研究排序，不是報酬預測。",
+      "selectedCount": 10,
+      "selected": [
+        {
+          "code": "6446",
+          "name": "藥華藥",
+          "rank": 1,
+          "sector": "醫療／生技／醫材",
+          "score": 87,
+          "components": {
+            "institutional": 41,
+            "financial": 35,
+            "relativeAction": 11
+          },
+          "close": 1445,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-28"
+        },
+        {
+          "code": "5388",
+          "name": "中磊",
+          "rank": 2,
+          "sector": "高速網通／光通訊",
+          "score": 84,
+          "components": {
+            "institutional": 38,
+            "financial": 29,
+            "relativeAction": 17
+          },
+          "close": 112.5,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-28"
+        },
+        {
+          "code": "3653",
+          "name": "健策",
+          "rank": 3,
+          "sector": "散熱／電源／機構件",
+          "score": 83,
+          "components": {
+            "institutional": 28,
+            "financial": 35,
+            "relativeAction": 20
+          },
+          "close": 5120,
+          "market": "上市",
+          "status": "持續追蹤",
+          "sourcePriceDate": "2026-12-28"
+        },
+        {
+          "code": "3661",
+          "name": "世芯-KY",
+          "rank": 4,
+          "sector": "先進製程／IC 設計",
+          "score": 83,
+          "components": {
+            "institutional": 42,
+            "financial": 35,
+            "relativeAction": 6
+          },
+          "close": 3810,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-28"
+        },
+        {
+          "code": "3529",
+          "name": "力旺",
+          "rank": 5,
+          "sector": "先進製程／IC 設計",
+          "score": 83,
+          "components": {
+            "institutional": 41,
+            "financial": 22,
+            "relativeAction": 20
+          },
+          "close": 3825,
+          "market": "上櫃",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-28"
+        },
+        {
+          "code": "1477",
+          "name": "聚陽",
+          "rank": 6,
+          "sector": "紡織／運動／戶外",
+          "score": 81,
+          "components": {
+            "institutional": 45,
+            "financial": 30,
+            "relativeAction": 6
+          },
+          "close": 289,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-28"
+        },
+        {
+          "code": "3017",
+          "name": "奇鋐",
+          "rank": 7,
+          "sector": "散熱／電源／機構件",
+          "score": 81,
+          "components": {
+            "institutional": 26,
+            "financial": 35,
+            "relativeAction": 20
+          },
+          "close": 2435,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-28"
+        },
+        {
+          "code": "2609",
+          "name": "陽明",
+          "rank": 8,
+          "sector": "航運／航空運輸",
+          "score": 79,
+          "components": {
+            "institutional": 38,
+            "financial": 35,
+            "relativeAction": 6
+          },
+          "close": 59.9,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-28"
+        },
+        {
+          "code": "6782",
+          "name": "視陽",
+          "rank": 9,
+          "sector": "醫療／生技／醫材",
+          "score": 79,
+          "components": {
+            "institutional": 38,
+            "financial": 35,
+            "relativeAction": 6
+          },
+          "close": 349.5,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-28"
+        },
+        {
+          "code": "1476",
+          "name": "儒鴻",
+          "rank": 10,
+          "sector": "紡織／運動／戶外",
+          "score": 77,
+          "components": {
+            "institutional": 41,
+            "financial": 30,
+            "relativeAction": 6
+          },
+          "close": 379,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-28"
+        }
+      ],
+      "note": "Append-only historical research observation. Not a trade or performance claim."
     }
   ]
 }
