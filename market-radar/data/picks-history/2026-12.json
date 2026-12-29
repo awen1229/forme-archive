@@ -3112,6 +3112,189 @@
         }
       ],
       "note": "Append-only historical research observation. Not a trade or performance claim."
+    },
+    {
+      "date": "2026-12-29",
+      "firstCapturedAt": "2026-12-29T19:05:15.496Z",
+      "publishedPicksAt": "2026-12-29T19:05:12.007Z",
+      "benchmark0050": {
+        "close": 90.8,
+        "date": "2026-12-29"
+      },
+      "indexPct": 2.39,
+      "marketBreadth": 80.6,
+      "sourceDates": {
+        "prices": "2026-12-29",
+        "chip": "2026-12-29",
+        "earnings": "2026-12-28T21:41:22.118Z",
+        "news": "2026-12-29T19:04:48.410Z",
+        "macro": "2026-12-29T19:05:12.007Z"
+      },
+      "rule": "籌碼45＋基本面35＋相對強弱與流動性20；已進行短期歷史近似回測，但尚無完整樣本外驗證；此分數是研究排序，不是報酬預測。",
+      "selectedCount": 10,
+      "selected": [
+        {
+          "code": "3443",
+          "name": "創意",
+          "rank": 1,
+          "sector": "先進製程／IC 設計",
+          "score": 90,
+          "components": {
+            "institutional": 35,
+            "financial": 35,
+            "relativeAction": 20
+          },
+          "close": 6625,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-29"
+        },
+        {
+          "code": "6147",
+          "name": "頎邦",
+          "rank": 2,
+          "sector": "封裝／半導體設備／測試",
+          "score": 89,
+          "components": {
+            "institutional": 34,
+            "financial": 35,
+            "relativeAction": 20
+          },
+          "close": 133,
+          "market": "上櫃",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-29"
+        },
+        {
+          "code": "2480",
+          "name": "敦陽科",
+          "rank": 3,
+          "sector": "資服／資安／軟體",
+          "score": 87,
+          "components": {
+            "institutional": 38,
+            "financial": 32,
+            "relativeAction": 17
+          },
+          "close": 211.5,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-29"
+        },
+        {
+          "code": "3023",
+          "name": "信邦",
+          "rank": 4,
+          "sector": "散熱／電源／機構件",
+          "score": 87,
+          "components": {
+            "institutional": 35,
+            "financial": 35,
+            "relativeAction": 17
+          },
+          "close": 323.5,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-29"
+        },
+        {
+          "code": "6446",
+          "name": "藥華藥",
+          "rank": 5,
+          "sector": "醫療／生技／醫材",
+          "score": 87,
+          "components": {
+            "institutional": 41,
+            "financial": 35,
+            "relativeAction": 11
+          },
+          "close": 1460,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-29"
+        },
+        {
+          "code": "3035",
+          "name": "智原",
+          "rank": 6,
+          "sector": "先進製程／IC 設計",
+          "score": 86,
+          "components": {
+            "institutional": 34,
+            "financial": 32,
+            "relativeAction": 20
+          },
+          "close": 190,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-29"
+        },
+        {
+          "code": "1519",
+          "name": "華城",
+          "rank": 7,
+          "sector": "重電／電網／電纜",
+          "score": 84,
+          "components": {
+            "institutional": 29,
+            "financial": 35,
+            "relativeAction": 20
+          },
+          "close": 671,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-29"
+        },
+        {
+          "code": "2609",
+          "name": "陽明",
+          "rank": 8,
+          "sector": "航運／航空運輸",
+          "score": 84,
+          "components": {
+            "institutional": 38,
+            "financial": 35,
+            "relativeAction": 11
+          },
+          "close": 61,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-29"
+        },
+        {
+          "code": "2301",
+          "name": "光寶科",
+          "rank": 9,
+          "sector": "散熱／電源／機構件",
+          "score": 83,
+          "components": {
+            "institutional": 28,
+            "financial": 35,
+            "relativeAction": 20
+          },
+          "close": 230,
+          "market": "上市",
+          "status": "持續追蹤",
+          "sourcePriceDate": "2026-12-29"
+        },
+        {
+          "code": "3044",
+          "name": "健鼎",
+          "rank": 10,
+          "sector": "PCB／CCL／ABF",
+          "score": 82,
+          "components": {
+            "institutional": 30,
+            "financial": 35,
+            "relativeAction": 17
+          },
+          "close": 499,
+          "market": "上市",
+          "status": "重點持續研究",
+          "sourcePriceDate": "2026-12-29"
+        }
+      ],
+      "note": "Append-only historical research observation. Not a trade or performance claim."
     }
   ]
 }
