@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "status": "collecting",
-  "generatedAt": "2026-12-30T23:25:54.392Z",
-  "asOf": "2026-12-30",
+  "generatedAt": "2026-12-31T18:59:13.031Z",
+  "asOf": "2026-12-31",
   "firstRecordedSignal": "2026-11-17",
-  "lastRecordedSignal": "2026-12-30",
-  "observations": 29,
+  "lastRecordedSignal": "2026-12-31",
+  "observations": 30,
   "horizons": {
     "5": {
       "completedCohorts": 0,
@@ -18,15 +18,8 @@
       "firstSignal": null,
       "lastSignal": null,
       "pendingCohorts": 6,
-      "incompleteCohorts": 23,
+      "incompleteCohorts": 24,
       "recentIncomplete": [
-        {
-          "status": "incomplete",
-          "reason": "0050 daily close missing",
-          "signalDate": "2026-12-15",
-          "entryDate": "2026-12-16",
-          "exitDate": "2026-12-23"
-        },
         {
           "status": "incomplete",
           "reason": "0050 daily close missing",
@@ -54,6 +47,13 @@
           "signalDate": "2026-12-21",
           "entryDate": "2026-12-22",
           "exitDate": "2026-12-30"
+        },
+        {
+          "status": "incomplete",
+          "reason": "0050 daily close missing",
+          "signalDate": "2026-12-22",
+          "entryDate": "2026-12-23",
+          "exitDate": "2026-12-31"
         }
       ],
       "latestCompleted": null
@@ -68,7 +68,7 @@
       "meanTopBottomSpreadPpt": null,
       "firstSignal": null,
       "lastSignal": null,
-      "pendingCohorts": 19,
+      "pendingCohorts": 20,
       "incompleteCohorts": 10,
       "recentIncomplete": [
         {
@@ -119,7 +119,7 @@
       "meanTopBottomSpreadPpt": null,
       "firstSignal": null,
       "lastSignal": null,
-      "pendingCohorts": 29,
+      "pendingCohorts": 30,
       "incompleteCohorts": 0,
       "recentIncomplete": [],
       "latestCompleted": null
